@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Survival Near The Zombies 1.0", "Survival Near The Zombies 1.0\Survival Near The Zombies 1.0.csproj", "{52F726E5-6986-44F0-B402-F7606D79077B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1\ClassLibrary1.csproj", "{4E6774DE-1C10-4B40-99FD-4DF31A57A158}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52F726E5-6986-44F0-B402-F7606D79077B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52F726E5-6986-44F0-B402-F7606D79077B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52F726E5-6986-44F0-B402-F7606D79077B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52F726E5-6986-44F0-B402-F7606D79077B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E6774DE-1C10-4B40-99FD-4DF31A57A158}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E6774DE-1C10-4B40-99FD-4DF31A57A158}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E6774DE-1C10-4B40-99FD-4DF31A57A158}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E6774DE-1C10-4B40-99FD-4DF31A57A158}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEBC617B-F662-476B-B9C7-D541EB8ED936}
+	EndGlobalSection
+EndGlobal
